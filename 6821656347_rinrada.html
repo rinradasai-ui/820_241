@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สร้างบัญชี Apple ของคุณ</title>
+  
+  <style>
+    body 
+    .main-container {
+      max-width: 460px;
+      margin: 40px auto 80px;
+      padding: 0 20px;
+
+    .form-header a {
+      color: #00070e;
+      text-decoration: none;
+    }
+
+    .form-header a:hover {
+      text-decoration: underline;
+    }
+
+    .row {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .form-group {
+      flex: 1;
+      position: relative;
+      margin-bottom: 14px;
+    }
+
+    .row .form-group {
+      margin-bottom: 0;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="tel"],
+    select {
+      width: 100%;
+      height: 54px;
+      padding: 14px 16px;
+      border: 1px solid #86868b;
+      border-radius: 12px;
+      font-size: 16px;
+      background-color: #ffffff;
+      color: #1d1d1f;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    input:focus, select:focus 
+      border-color: #0066cc;
+      box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.2);
+    .floating-select {
+      position: relative;
+    .floating-select select {
+      padding-top: 22px;
+      padding-bottom: 6px;
+    .dob-label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      font-weight: 500;
+      margin: 18px 0 8px;
+    .input-with-icon {
+      position: relative;
+
+
+    .input-with-icon .help-icon {
+      position: absolute;
+      right: 16px;
+      top: 50%;
+    .checkbox-group {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 18px;
+    .checkbox-text label {
+      display: block;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      margin-bottom: 2px;   
+  <style>
+     color: #00070e;
+    body 
+  </style>
+</head>
+<body>
+
+  <nav class="sub-nav">
+    <div class="sub-nav-inner">
+      <div class="sub-nav-title">บัญชี Apple</div>
+      <div class="sub-nav-links">
+        <a href="#">ลงชื่อเข้า</a>
+        <a href="#" class="active">สร้างบัญชี Apple ของคุณ</a>
+        <a href="#">คำถามที่พบบ่อย</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="main-container">
+    <div class="form-header">
+      <h1>สร้างบัญชี Apple ของคุณ</h1>
+      <p style="text-align: center;">บัญชี Apple คือบัญชีเดียวเท่านั้นที่คุณต้องการสำหรับการใช้บริการ<br>ทุกอย่างจาก Apple</p>
+      <p class="cta">มีบัญชี Apple แล้วใช่ไหม? <a href="#">ลงชื่อเข้า 
+
+    <form>
+      <div class="row">
+        <div class="form-group">
+          <input type="text" name="first_name" placeholder="ชื่อ" required>
+        </div>
+        <div class="form-group">
+          <input type="text" name="last_name" placeholder="นามสกุล" required>
+        </div>
+      </div>
+      <div class="form-group floating-select">
+        <label for="country">ประเทศ/ภูมิภาค</label>
+        <select id="country" name="country">
+          <option value="TH" selected>ไทย</option>
+          <option value="US">สหรัฐอเมริกา</option>
+          <option value="JP">ญี่ปุ่น</option>
+        </select>
+      </div>
+        วันเกิด
+      </div>
+      <div class="row">
+        <div class="form-group">
+          <select name="dob_day" required>
+            <option value="" disabled selected hidden>วันที่</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            
+          </select>
+        </div>
+        <div class="form-group">
+          <select name="dob_month" required>
+            <option value="" disabled selected hidden>เดือน</option>
+            <option value="1">มกราคม</option>
+            <option value="2">กุมภาพันธ์</option>
+            <option value="3">มีนาคม</option>
+            <option value="4">เมษายน</option>
+            <option value="5">พฤษภาคม</option>
+            <option value="6">มิถุนายน</option>
+            <option value="7">กรกฎาคม</option>
+            <option value="8">สิงหาคม</option>
+            <option value="9">กันยายน</option>
+            <option value="10">ตุลาคม</option>
+            <option value="11">พฤศจิกายน</option>
+            <option value="12">ธันวาคม</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <select name="dob_year" required>
+            <option value="" disabled selected hidden>ปี</option>
+            <option value="2569">2569</option>
+            
+          </select>
+        </div>
+      </div>
+      <hr>
+      <div class="form-group">
+        <input type="email" name="email" placeholder="name@example.com" required>
+      </div>
+      <div class="form-group">
+        <input type="password" name="password" placeholder="รหัสผ่าน" required>
+      </div>
+      <div class="form-group">
+        <input type="password" name="confirm_password" placeholder="ยืนยันรหัสผ่าน" required>
+      </div>
+      <hr>
+      <div class="form-group floating-select">
+        <label style="color: #0f0000;" for="phone_code">ตัวเลือกประเทศ</label>
+        <select id="phone_code" name="phone_code">
+          <option value="+66" selected>+66 (ไทย)</option>
+          <option value="+1">+1 (สหรัฐอเมริกา)</option>
+          <option value="+81">+81 (ญี่ปุ่น)</option>
+        </select>
+      </div>
+      <div class="form-group input-with-icon">
+        <input type="tel" name="phone" placeholder="หมายเลขโทรศัพท์" required>
+      </div>
+
+      <p style="color: #0f0000; font-size: 14px;"class="helper-text">
+        แน่ใจว่าคุณป้อนหมายเลขโทรศัพท์ที่คุณสามารถเข้าถึงได้ตลอดเวลา หมายเลขโทรศัพท์ที่จะถูกใช้เพื่อตรวจสอบยืนยันทุกครั้งเมื่อคุณลงชื่อเข้าใช้บนอุปกรณ์ใหม่หรือเว็บเบราว์เซอร์ อาจมีอัตราค่าบริการสำหรับการส่งข้อความหรือข้อมูล
+      </p>
+
+      <hr>
+
+      <div class="checkbox-group">
+        <input type="checkbox" id="news_announcements" checked>
+        <div class="checkbox-text">
+          <label style="color: #0f0000for="news_announcements">ประกาศ</label>
+          <p style="color: #0f0000; font-size: 14px;>รับอีเมลและการสื่อสารต่างๆ จาก Apple ซึ่งรวมถึงประกาศ, การตลาด, รายการแนะนำ และการอัพเดตเกี่ยวกับผลิตภัณฑ์ บริการ และซอฟต์แวร์ของ Apple</p>
+        </div>
+      </div>
+
+      <div class="checkbox-group">
+        <input type="checkbox" id="news_apps" checked>
+        <div class="checkbox-text">
+          <label style="color: #0f0000 for="news_apps">แอป, เพลง, TV และอื่นๆ  <p style="color: #0f0000; font-size: 14px;"
+          <p style="color: #0f0000; font-size: 14px;">รับอีเมลและการสื่อสารต่างๆ จาก Apple ซึ่งรวมถึงรายการออกใหม่, เนื้อหาสุดพิเศษ, ข้อเสนอพิเศษ และการตลาด ตลอดจนรายการแนะนำสำหรับแอป, เพลง, ภาพยนตร์, TV, หนังสือ, พ็อดคาสท์ และอื่นๆ</p>
+        </div>
+      </div>
+    </form>
+  </main>
+
+</body>
+</html>
